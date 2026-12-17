@@ -1,0 +1,10 @@
+{
+  "building": "Edifício Exemplo",
+  "tasks": [
+    { "id": "E1", "system": "elevator", "task": "Elevator preventive maintenance", "periodicityMonths": 1, "monthsSinceLast": 0.5, "estimatedCost": 1800 },
+    { "id": "E2", "system": "water", "task": "Clean and disinfect the water tank", "periodicityMonths": 6, "monthsSinceLast": 7, "estimatedCost": 2400 },
+    { "id": "E3", "system": "fire", "task": "Inspect and recharge extinguishers", "periodicityMonths": 12, "monthsSinceLast": 11, "estimatedCost": 1500 },
+    { "id": "E4", "system": "facade", "task": "Inspect facade and sealant joints", "periodicityMonths": 36, "monthsSinceLast": 20, "estimatedCost": 12000 },
+    { "id": "E5", "system": "electrical", "task": "Thermography of electrical panels", "periodicityMonths": 12, "monthsSinceLast": 3, "estimatedCost": 3200 }
+  ]
+}
