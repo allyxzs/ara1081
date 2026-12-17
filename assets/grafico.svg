@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="532" viewBox="0 0 920 532" role="img" aria-label="Elapsed share of each maintenance period">
+<rect width="920" height="532" fill="#051512"/>
+<text x="36" y="36" fill="#ccfbf1" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1081 · Building Guide — maintenance clock per task</text>
+<text x="36" y="58" fill="#7dd3c8" font-family="system-ui,sans-serif" font-size="13">Fictional demo building · 2026-12-17 · bar = time since last service vs. its period · dashed line = deadline</text>
+<g font-family="system-ui,sans-serif">
+<line x1="300.0" y1="70" x2="300.0" y2="486" stroke="#134e4a" stroke-width="1" stroke-dasharray="none"/><text x="300.0" y="62" fill="#7dd3c8" font-size="12" text-anchor="middle">0%</text>
+<line x1="465.6" y1="70" x2="465.6" y2="486" stroke="#134e4a" stroke-width="1" stroke-dasharray="none"/><text x="465.6" y="62" fill="#7dd3c8" font-size="12" text-anchor="middle">50%</text>
+<line x1="631.3" y1="70" x2="631.3" y2="486" stroke="#f87171" stroke-width="2" stroke-dasharray="5 4"/><text x="631.3" y="62" fill="#7dd3c8" font-size="12" text-anchor="middle">100%</text>
+<line x1="796.9" y1="70" x2="796.9" y2="486" stroke="#134e4a" stroke-width="1" stroke-dasharray="none"/><text x="796.9" y="62" fill="#7dd3c8" font-size="12" text-anchor="middle">150%</text>
+<text x="286" y="98" fill="#ccfbf1" font-size="13" text-anchor="end">T04 · fire</text>
+<rect x="300" y="83" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="83" width="530.0" height="18" rx="9" fill="#f87171"/>
+<text x="842" y="98" fill="#f87171" font-size="12.5" font-weight="bold">overdue -2mo</text>
+<text x="286" y="132" fill="#ccfbf1" font-size="13" text-anchor="end">T06 · electrical</text>
+<rect x="300" y="117" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="117" width="387.6" height="18" rx="9" fill="#f87171"/>
+<text x="842" y="132" fill="#f87171" font-size="12.5" font-weight="bold">overdue -2mo</text>
+<text x="286" y="166" fill="#ccfbf1" font-size="13" text-anchor="end">T02 · water</text>
+<rect x="300" y="151" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="151" width="387.6" height="18" rx="9" fill="#f87171"/>
+<text x="842" y="166" fill="#f87171" font-size="12.5" font-weight="bold">overdue -1mo</text>
+<text x="286" y="200" fill="#ccfbf1" font-size="13" text-anchor="end">T12 · garage</text>
+<rect x="300" y="185" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="185" width="496.9" height="18" rx="9" fill="#f87171"/>
+<text x="842" y="200" fill="#f87171" font-size="12.5" font-weight="bold">overdue -3mo</text>
+<text x="286" y="234" fill="#ccfbf1" font-size="13" text-anchor="end">T07 · lightning</text>
+<rect x="300" y="219" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="219" width="331.3" height="18" rx="9" fill="#facc15"/>
+<text x="842" y="234" fill="#facc15" font-size="12.5" font-weight="bold">due-soon 0mo</text>
+<text x="286" y="268" fill="#ccfbf1" font-size="13" text-anchor="end">T01 · elevator</text>
+<rect x="300" y="253" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="253" width="165.6" height="18" rx="9" fill="#facc15"/>
+<text x="842" y="268" fill="#facc15" font-size="12.5" font-weight="bold">due-soon +0.5mo</text>
+<text x="286" y="302" fill="#ccfbf1" font-size="13" text-anchor="end">T03 · fire</text>
+<rect x="300" y="287" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="287" width="304.8" height="18" rx="9" fill="#facc15"/>
+<text x="842" y="302" fill="#facc15" font-size="12.5" font-weight="bold">due-soon +1mo</text>
+<text x="286" y="336" fill="#ccfbf1" font-size="13" text-anchor="end">T09 · roof</text>
+<rect x="300" y="321" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="321" width="304.8" height="18" rx="9" fill="#facc15"/>
+<text x="842" y="336" fill="#facc15" font-size="12.5" font-weight="bold">due-soon +0.5mo</text>
+<text x="286" y="370" fill="#ccfbf1" font-size="13" text-anchor="end">T11 · pool</text>
+<rect x="300" y="355" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="355" width="109.3" height="18" rx="9" fill="#2dd4bf"/>
+<text x="842" y="370" fill="#2dd4bf" font-size="12.5" font-weight="bold">ok +2mo</text>
+<text x="286" y="404" fill="#ccfbf1" font-size="13" text-anchor="end">T10 · plumbing</text>
+<rect x="300" y="389" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="389" width="109.3" height="18" rx="9" fill="#2dd4bf"/>
+<text x="842" y="404" fill="#2dd4bf" font-size="12.5" font-weight="bold">ok +4mo</text>
+<text x="286" y="438" fill="#ccfbf1" font-size="13" text-anchor="end">T08 · gas</text>
+<rect x="300" y="423" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="423" width="109.3" height="18" rx="9" fill="#2dd4bf"/>
+<text x="842" y="438" fill="#2dd4bf" font-size="12.5" font-weight="bold">ok +8mo</text>
+<text x="286" y="472" fill="#ccfbf1" font-size="13" text-anchor="end">T05 · facade</text>
+<rect x="300" y="457" width="530" height="18" rx="9" fill="#0b2422"/>
+<rect x="300" y="457" width="185.5" height="18" rx="9" fill="#2dd4bf"/>
+<text x="842" y="472" fill="#2dd4bf" font-size="12.5" font-weight="bold">ok +16mo</text>
+</g>
+</svg>
